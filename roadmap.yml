@@ -1,6 +1,6 @@
 scope: product
-name: SAF Model Registry
-repos: [saf-model-registry]
+name: SAF Model Catalog
+repos: [saf-model-catalog]
 milestones:
   - version: v0.1.0
     current: true
