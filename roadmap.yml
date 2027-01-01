@@ -7,4 +7,6 @@ milestones:
     current: true
     features:
       - https://github.com/poesis-cloud/saf-model-catalog/issues/2
+  - version: v1.0.0-beta.1
+    due: "2027-03-15"
   - version: v1.0.0
