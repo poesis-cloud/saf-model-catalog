@@ -13,3 +13,10 @@ its Features are worked. Today a catalog of models ships inside the SAF Agentic 
 
 Apache License 2.0: see [LICENSE](LICENSE) and [NOTICE](NOTICE). Poesis, SAF and the other
 Poesis marks are trademarks of Clément Cazaud and are not licensed (see NOTICE).
+
+<!-- roadmap:start -->
+## Roadmap
+
+![Roadmap](docs/roadmap.svg)
+
+<!-- roadmap:end -->

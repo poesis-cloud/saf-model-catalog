@@ -3,5 +3,10 @@ name: SAF Model Catalog
 repos: [saf-model-catalog]
 milestones:
   - version: v0.1.0
+  - version: v1.0.0-alpha.1
     current: true
+    features:
+      - https://github.com/poesis-cloud/saf-model-catalog/issues/2
+  - version: v1.0.0-beta.1
+    due: "2027-03-15"
   - version: v1.0.0
